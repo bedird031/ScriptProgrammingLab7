@@ -260,3 +260,66 @@ p a:hover {
     right: calc(50% - 50px);
   }
 }
+
+/* Compare all MATLAB plots before zooming in on one. */
+body:has(#matlab-gallery[open]) {
+  overflow: hidden;
+}
+
+#matlab-gallery {
+  width: min(96vw, 1800px);
+  max-width: 96vw;
+  max-height: 96dvh;
+  padding: clamp(14px, 2vw, 30px);
+}
+
+#matlab-gallery::backdrop {
+  background: rgb(6 22 35 / 78%);
+}
+
+.plot-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(12px, 1.4vw, 24px);
+}
+
+.plot-grid button {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--heading-color);
+  font-weight: 600;
+  cursor: zoom-in;
+}
+
+.plot-grid img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1.9;
+  max-height: calc(100dvh - 180px);
+  margin-bottom: 8px;
+  border-radius: 8px;
+  background: #111;
+  object-fit: contain;
+}
+
+.plot-grid button:hover img,
+.plot-grid button:focus-visible img {
+  outline: 3px solid var(--accent-color);
+}
+
+@media (max-aspect-ratio: 1/1) {
+  #matlab-gallery {
+    width: min(94vw, 52dvh);
+  }
+
+  .plot-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .plot-grid img {
+    max-height: calc((100dvh - 230px) / 3);
+    margin-bottom: 4px;
+  }
+}

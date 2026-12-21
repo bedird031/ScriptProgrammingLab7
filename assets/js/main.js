@@ -134,6 +134,30 @@
     selector: '.glightbox'
   });
 
+  // Build the overview from the plots already on the page.
+  const gallery = document.getElementById('matlab-gallery');
+  if (gallery) {
+    const grid = gallery.querySelector('.plot-grid');
+    document.querySelectorAll('.filter-matlab .plot-link').forEach(plot => {
+      const tile = document.createElement('button');
+      tile.type = 'button';
+      tile.append(plot.querySelector('img').cloneNode(), plot.querySelector('h4').textContent);
+      tile.addEventListener('click', () => {
+        gallery.close();
+        glightbox.once('close', () => {
+          gallery.showModal();
+          tile.focus();
+        });
+        glightbox.open(plot);
+      });
+      grid.append(tile);
+    });
+
+    gallery.addEventListener('click', event => {
+      if (event.target === gallery) gallery.close();
+    });
+  }
+
   /**
    * Init isotope layout and filters
    */
@@ -160,14 +184,8 @@
         // A click can happen before the images finish loading.
         initIsotope?.arrange({ filter });
 
-        // All three plots match this filter. Open them as a browsable gallery.
-        if (filter === '.filter-matlab') {
-          const firstPlot = isotopeItem.querySelector('.filter-matlab .glightbox');
-          if (firstPlot) {
-            const button = this.querySelector('button');
-            glightbox.once('close', () => button.focus({ preventScroll: true }));
-            glightbox.open(firstPlot);
-          }
+        if (filter === '.filter-matlab' && gallery) {
+          gallery.showModal();
         }
         if (typeof aosInit === 'function') {
           aosInit();

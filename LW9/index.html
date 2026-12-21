@@ -132,7 +132,7 @@
               <button type="button">All</button>
             </li>
             <li data-filter=".filter-matlab">
-              <button type="button" aria-haspopup="dialog" title="Open MATLAB gallery">MATLAB</button>
+              <button type="button" aria-haspopup="dialog" aria-controls="matlab-gallery" title="Show all MATLAB plots">MATLAB</button>
             </li>
           </ul>
           <div class="row gy-4 isotope-container">
@@ -261,6 +261,14 @@
     aria-label="Back to top">
     <i class="bi bi-arrow-up-short"></i>
   </a>
+
+  <dialog id="matlab-gallery" aria-labelledby="gallery-title" class="border-0 rounded-4 shadow-lg">
+    <form method="dialog" class="d-flex align-items-center justify-content-between mb-3">
+      <h2 id="gallery-title" class="h4 mb-0">MATLAB plots</h2>
+      <button class="btn-close p-2" aria-label="Close gallery" autofocus></button>
+    </form>
+    <div class="plot-grid"></div>
+  </dialog>
 
   <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
   <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
