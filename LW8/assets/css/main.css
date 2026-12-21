@@ -1457,3 +1457,20 @@ section,
 .starter-section {
   /* Add your styles here */
 }
+/* Keep gallery controls reachable on narrow screens. */
+@media (max-width: 768px) {
+  .glightbox-clean .gprev,
+  .glightbox-clean .gnext {
+    top: 12px;
+    width: 44px;
+    height: 44px;
+  }
+
+  .glightbox-clean .gprev {
+    left: calc(50% - 50px);
+  }
+
+  .glightbox-clean .gnext {
+    right: calc(50% - 50px);
+  }
+}

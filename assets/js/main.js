@@ -156,9 +156,19 @@
       filters.addEventListener('click', function() {
         isotopeItem.querySelector('.isotope-filters .filter-active').classList.remove('filter-active');
         this.classList.add('filter-active');
-        initIsotope.arrange({
-          filter: this.getAttribute('data-filter')
-        });
+        filter = this.dataset.filter;
+        // A click can happen before the images finish loading.
+        initIsotope?.arrange({ filter });
+
+        // All three plots match this filter. Open them as a browsable gallery.
+        if (filter === '.filter-matlab') {
+          const firstPlot = isotopeItem.querySelector('.filter-matlab .glightbox');
+          if (firstPlot) {
+            const button = this.querySelector('button');
+            glightbox.once('close', () => button.focus({ preventScroll: true }));
+            glightbox.open(firstPlot);
+          }
+        }
         if (typeof aosInit === 'function') {
           aosInit();
         }
