@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Interactive skill progress | Bedirhan Demir</title>
+  <meta name="description" content="Bedirhan Demir CV page">
+  <meta name="author" content="Bedirhan Demir">
+  <link href="assets/img/cv-icon.svg" rel="icon">
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/css/main.css" rel="stylesheet">
+  <link href="assets/css/custom.css" rel="stylesheet">
+</head>
+<body class="index-page">
+  <div class="container d-flex align-items-center gap-3 pt-4 px-4">
+    <img src="assets/img/cv-icon.svg" width="36" height="36" alt="">
+    <strong>Bedirhan Demir</strong>
+    <span class="ms-auto text-secondary d-none d-sm-inline">Engineering · VILNIUS TECH</span>
+  </div>
+
+  <main class="main">
+    <!-- LW12 · Skill Progress -->
+    <section id="skill-progress" class="skill-progress section">
+      <div class="container section-title">
+        <h2>Skill Progress</h2>
+        <p>Change a skill’s status to update your progress.</p>
+      </div>
+      <div class="container">
+        <div class="progress-summary" aria-live="polite">
+          <strong id="xp-total"></strong>
+          <strong id="level"></strong>
+          <span id="stats"></span>
+          <div class="xp-track" role="progressbar" aria-label="Progress to next level"
+            aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+            <div id="xp-bar"></div>
+          </div>
+          <span id="progress-label"></span>
+        </div>
+        <div class="board">
+
+          <div class="board-column">
+            <h3>Planned</h3>
+            <div class="skill-cards" data-status="Planned"></div>
+          </div>
+
+          <div class="board-column">
+            <h3>In Progress</h3>
+            <div class="skill-cards" data-status="In Progress"></div>
+          </div>
+
+          <div class="board-column">
+            <h3>Completed</h3>
+            <div class="skill-cards" data-status="Completed"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer light-background">
+    <div class="container">
+      <strong>Bedirhan Demir · Vilnius, Lithuania</strong>
+      <div class="credits">
+        Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a> |
+        <a href="https://bootstrapmade.com/tools/">DevTools</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/custom.js" defer></script>
+</body>
+</html>

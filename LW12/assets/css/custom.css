@@ -1,0 +1,134 @@
+/* Bedirhan Demir · CV */
+:root {
+  --accent-color: #106e78;
+  --heading-color: #152f48;
+  --line: #d3e2e7;
+  --shadow: 0 6px 22px rgb(21 47 72 / 7%);
+}
+
+.section-title {
+  padding-bottom: 28px;
+}
+
+.progress-summary {
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 22px;
+  box-shadow: var(--shadow);
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+#xp-total {
+  color: var(--heading-color);
+  font-size: 1.5rem;
+}
+
+#level {
+  color: var(--accent-color);
+  font-size: 1.1rem;
+}
+
+#stats,
+.xp-track,
+#progress-label {
+  grid-column: 1 / -1;
+}
+
+.xp-track {
+  height: 14px;
+  background: #dae9ee;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+#xp-bar {
+  width: 0;
+  height: 100%;
+  background: var(--accent-color);
+  transition: width 0.3s;
+}
+
+#progress-label {
+  font-size: 0.9rem;
+}
+
+
+/* Skill categories and cards */
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.board-column {
+  --status-color: #476386;
+  background: #eff4fb;
+  border-radius: 16px;
+  padding: 20px;
+}
+
+.board-column:nth-child(2) {
+  --status-color: #8d5216;
+  background: #fff6e8;
+}
+
+.board-column:nth-child(3) {
+  --status-color: #106757;
+  background: #e6f5f1;
+}
+
+.board-column h3 {
+  color: var(--status-color);
+  font-size: 1.25rem;
+}
+
+.skill-card {
+  background: white;
+  padding: 16px;
+  margin-top: 14px;
+  border-left: 4px solid var(--status-color);
+  border-radius: 10px;
+  box-shadow: var(--shadow);
+}
+
+.skill-card h4 {
+  font-size: 1.05rem;
+}
+
+.skill-card p {
+  margin: 0;
+  color: var(--status-color);
+  font-size: 0.95rem;
+}
+
+.skill-card select {
+  width: 100%;
+  padding: 9px;
+  margin-top: 12px;
+  border-radius: 7px;
+  background: white;
+  color: var(--heading-color);
+  border: 1px solid #a1b9c3;
+}
+
+@media (max-width: 991px) {
+  .board {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 575px) {
+  .progress-summary {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #xp-bar {
+    transition: none;
+  }
+}

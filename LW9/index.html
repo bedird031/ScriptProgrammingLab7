@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CV styles | Bedirhan Demir</title>
+  <meta name="description" content="Bedirhan Demir CV page">
+  <meta name="author" content="Bedirhan Demir">
+  <link href="assets/img/cv-icon.svg" rel="icon">
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/css/main.css" rel="stylesheet">
+  <link href="assets/css/custom.css" rel="stylesheet">
+</head>
+<body class="index-page">
+  <header id="header" class="header d-flex flex-column justify-content-center pe-none">
+    <button class="header-toggle d-xl-none bi bi-list border-0 pe-auto" type="button"
+      aria-label="Toggle navigation" aria-controls="navmenu"></button>
+    <nav id="navmenu" class="navmenu">
+      <ul>
+        <li>
+          <a class="pe-auto" href="#about" aria-label="About">
+            <i class="bi bi-person navicon" aria-hidden="true"></i>
+            <span>About</span>
+          </a>
+        </li>
+        <li>
+          <a class="pe-auto" href="#resume" aria-label="Resume">
+            <i class="bi bi-file-earmark-text navicon" aria-hidden="true"></i>
+            <span>Resume</span>
+          </a>
+        </li>
+        <li>
+          <a class="pe-auto" href="#portfolio" aria-label="Portfolio">
+            <i class="bi bi-images navicon" aria-hidden="true"></i>
+            <span>Portfolio</span>
+          </a>
+        </li>
+        <li>
+          <a class="pe-auto" href="#services" aria-label="Services">
+            <i class="bi bi-hdd-stack navicon" aria-hidden="true"></i>
+            <span>Services</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="container d-flex align-items-center gap-3 pt-4 px-4">
+    <img src="assets/img/cv-icon.svg" width="36" height="36" alt="">
+    <strong>Bedirhan Demir</strong>
+    <span class="ms-auto text-secondary d-none d-sm-inline">Engineering · VILNIUS TECH</span>
+  </div>
+
+  <main class="main">
+    <!-- LW9 · About -->
+    <section id="about" class="about section">
+      <div class="container section-title">
+        <h2>About</h2>
+      </div>
+      <div class="container">
+        <div class="row gy-4 align-items-center">
+          <div class="col-12">
+            <div class="content">
+              <h2>Engineering Student &amp; Freelance Software Developer</h2>
+              <p>
+                I study engineering at VILNIUS TECH and live in Vilnius, Lithuania. Before moving
+                here, I spent two years in university education in Türkiye. Alongside my studies,
+                I work independently on software projects.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LW9 · Resume -->
+    <section id="resume" class="resume section">
+      <div class="container section-title">
+        <h2>Resume</h2>
+      </div>
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-6">
+            <h3 class="resume-title">Education</h3>
+
+            <div class="resume-item">
+              <h4>Engineering studies</h4>
+              <p>
+                <em>VILNIUS TECH, Vilnius, Lithuania</em>
+              </p>
+              <p>Engineering education alongside independent technical projects.</p>
+            </div>
+
+            <div class="resume-item">
+              <h4>Previous university education</h4>
+              <p>
+                <em>Türkiye</em>
+              </p>
+              <p>Two years of university education.</p>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <h3 class="resume-title">Experience &amp; projects</h3>
+
+            <div class="resume-item">
+              <h4>Freelance software development</h4>
+              <p>Independent software work alongside my studies.</p>
+            </div>
+
+            <div class="resume-item">
+              <h4>Electronics and analysis</h4>
+              <p>INA849 symbol and SOIC-8 footprint work in KiCad, and DC motor analysis.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LW9 · Portfolio -->
+    <section id="portfolio" class="portfolio section">
+      <div class="container section-title">
+        <h2>Portfolio</h2>
+        <p>Selected MATLAB plots from my studies.</p>
+      </div>
+      <div class="container">
+        <div class="isotope-layout" data-default-filter="*" data-layout="masonry"
+          data-sort="original-order">
+          <ul class="portfolio-filters isotope-filters">
+            <li data-filter="*" class="filter-active">
+              <button type="button">All</button>
+            </li>
+            <li data-filter=".filter-matlab">
+              <button type="button">MATLAB</button>
+            </li>
+          </ul>
+          <div class="row gy-4 isotope-container">
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-matlab">
+              <a href="assets/img/lw4-surface.png" title="LW4: 3D Surface"
+                data-gallery="portfolio-gallery-matlab" class="glightbox plot-link"
+                aria-label="Enlarge 3D surface">
+                <img src="assets/img/lw4-surface.png" class="img-fluid"
+                  alt="A three-dimensional MATLAB surface plot of f(x,y), shown in blue and green.">
+                <div class="portfolio-info">
+                  <h4>3D surface</h4>
+                  <p>A MATLAB surface plotted with the winter colour map.</p>
+                </div>
+              </a>
+            </div>
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-matlab">
+              <a href="assets/img/Figure_3.png" title="Exam marks"
+                data-gallery="portfolio-gallery-matlab" class="glightbox plot-link"
+                aria-label="Enlarge Exam marks">
+                <img src="assets/img/Figure_3.png" class="img-fluid"
+                  alt="Grouped exam marks and stacked total marks for four students.">
+                <div class="portfolio-info">
+                  <h4>Exam marks</h4>
+                  <p>Grouped and stacked bar charts for four students.</p>
+                </div>
+              </a>
+            </div>
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-matlab">
+              <a href="assets/img/lw4-effects.png" title="LW4: Surface Effects"
+                data-gallery="portfolio-gallery-matlab" class="glightbox plot-link"
+                aria-label="Enlarge Surface effects">
+                <img src="assets/img/lw4-effects.png" class="img-fluid"
+                  alt="Three MATLAB surface plots demonstrating contour lines, camera lighting, and transparency.">
+                <div class="portfolio-info">
+                  <h4>Surface effects</h4>
+                  <p>Contour lines, lighting and transparency in MATLAB.</p>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LW9 · Services -->
+    <section id="services" class="services section">
+      <div class="container section-title">
+        <h2>Services</h2>
+        <p>Example services and prices.</p>
+        <p>
+          <a class="pe-auto" href="#portfolio">See sample work</a>
+        </p>
+      </div>
+      <div class="container">
+        <div class="service-details">
+          <div class="table-responsive">
+
+            <table aria-label="Example service prices in euros">
+              <thead>
+                <tr>
+                  <th scope="col">Service</th>
+                  <th scope="col">Description</th>
+                  <th scope="col">Price</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Personal CV Website</td>
+                  <td>Responsive personal profile</td>
+                  <td>€100</td>
+                </tr>
+                <tr>
+                  <td>MATLAB Data Visualization</td>
+                  <td>Data plots and charts</td>
+                  <td>€40</td>
+                </tr>
+                <tr>
+                  <td>Schematic and Footprint Drafting</td>
+                  <td>Electronic design drafting</td>
+                  <td>€50</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="row gy-3 service-lists">
+            <div class="col-md-6">
+              <h3>Tools</h3>
+              <ul class="tool-list">
+                <li>MATLAB</li>
+                <li>
+                  KiCad
+                  <ul>
+                    <li>Schematic Editor</li>
+                    <li>Footprint Editor</li>
+                  </ul>
+                </li>
+                <li>Visual Studio Code</li>
+              </ul>
+            </div>
+            <div class="col-md-6">
+              <h3>CV website process</h3>
+              <ol class="process-list">
+                <li>Discuss content and goals</li>
+                <li>Design and build the page</li>
+                <li>Test and refine the result</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer light-background">
+    <div class="container">
+      <strong>Bedirhan Demir · Vilnius, Lithuania</strong>
+      <div class="credits">
+        Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a> |
+        <a href="https://bootstrapmade.com/tools/">DevTools</a>
+      </div>
+    </div>
+  </footer>
+
+  <a id="scroll-top" href="#" class="scroll-top d-flex align-items-center justify-content-center"
+    aria-label="Back to top">
+    <i class="bi bi-arrow-up-short"></i>
+  </a>
+
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

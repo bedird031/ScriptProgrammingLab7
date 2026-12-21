@@ -1,0 +1,244 @@
+/* 1 · CV typography */
+:root {
+  --default-font: "Segoe UI", system-ui, sans-serif;
+  --heading-font: "Trebuchet MS", "Segoe UI", sans-serif;
+  --heading-color: #152f48;
+  --accent-color: #106e78;
+  --mist: #f2f8f9;
+  --line: #d3e2e7;
+}
+
+body {
+  font-family: var(--default-font);
+  color: #344b5d;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--heading-font);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.25;
+  color: var(--heading-color);
+}
+
+.section-title h2 {
+  font-size: clamp(1.9rem, 3vw, 2.4rem);
+}
+
+p {
+  font-size: 1.025rem;
+  line-height: 1.7;
+  margin-bottom: 0.85rem;
+}
+
+/* 2 · Links and Portfolio buttons */
+p a, .credits a {
+  color: var(--accent-color);
+  text-decoration: underline;
+  text-underline-offset: 0.22em;
+  font-weight: 600;
+}
+
+p a:hover {
+  color: #0a4852;
+  text-decoration-thickness: 2px;
+}
+
+.portfolio .portfolio-filters li {
+  padding: 0;
+  background: transparent;
+}
+
+.portfolio-filters button {
+  background: white;
+  color: var(--accent-color);
+  padding: 10px 24px;
+  border: 1px solid var(--accent-color);
+  border-radius: 9px;
+  font-weight: 600;
+  transition: background 0.15s, transform 0.15s;
+}
+
+.filter-active button {
+  background: var(--accent-color);
+  color: white;
+}
+
+.portfolio-filters button:hover {
+  background: #094854;
+  color: white;
+  transform: translateY(-2px);
+}
+
+.portfolio-filters button:active {
+  background: #132d46;
+  transform: translateY(2px);
+}
+
+/* 3 · Spacing and content blocks */
+.about, .resume, .portfolio {
+  margin: 12px auto;
+  padding: clamp(44px, 5vw, 76px) 0;
+}
+
+.section-title {
+  padding-bottom: 28px;
+}
+
+.about, .portfolio {
+  background: var(--mist);
+}
+
+.about .content, .resume .resume-item,
+.portfolio .plot-link, .service-details {
+  display: block;
+  padding: 22px;
+  margin-bottom: 18px;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  box-shadow: 0 6px 22px rgb(21 47 72 / 8%);
+}
+
+.resume .resume-item::before {
+  top: 26px;
+}
+
+.portfolio .plot-link {
+  padding: 10px;
+  cursor: zoom-in;
+}
+
+.plot-link img {
+  width: 100%;
+  aspect-ratio: 1.9;
+  object-fit: contain;
+  background: #111;
+  border-radius: 10px;
+}
+
+.portfolio .portfolio-item .portfolio-info {
+  position: static;
+  opacity: 1;
+  background: white;
+  padding: 16px 10px 4px;
+}
+
+/* 4 · Side menu and back-to-top button */
+.navmenu a, .navmenu a:focus {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  box-shadow: 0 4px 14px rgb(21 47 72 / 9%);
+  font-weight: 600;
+}
+
+.navmenu .active, .navmenu .active:focus, .navmenu li:hover > a {
+  background: var(--accent-color);
+  border-color: var(--accent-color);
+  color: white;
+}
+
+.scroll-top {
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background: var(--heading-color);
+  border: 2px solid white;
+  box-shadow: 0 4px 15px rgb(21 47 72 / 20%);
+}
+
+.scroll-top:hover {
+  background: var(--accent-color);
+}
+
+/* 5 · Tools and nested list */
+.service-lists {
+  margin-top: 20px;
+}
+
+.tool-list, .tool-list ul, .process-list {
+  list-style: none;
+  padding: 0;
+}
+
+.service-lists li {
+  margin: 10px 0;
+}
+
+.tool-list > li::before {
+  content: "◆";
+  color: var(--accent-color);
+  margin-right: 12px;
+}
+
+.tool-list ul {
+  padding-left: 26px;
+  font-size: 0.95rem;
+}
+
+.tool-list ul li::before {
+  content: "–";
+  color: #a34a24;
+  margin-right: 10px;
+}
+
+/* 6 · Number the steps */
+.process-list {
+  counter-reset: step;
+}
+
+.process-list > li {
+  counter-increment: step;
+}
+
+.process-list > li::before {
+  content: counter(step);
+  display: inline-block;
+  text-align: center;
+  font-weight: 700;
+  border-radius: 50%;
+  background: #d9efef;
+  color: #0a525c;
+  width: 1.65rem;
+  line-height: 1.65rem;
+  margin-right: 10px;
+}
+
+/* LW9 · Service prices */
+.service-details table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.service-details th,
+.service-details td {
+  border: 1px solid var(--line);
+  padding: 14px;
+  text-align: center;
+}
+
+.service-details th {
+  color: white;
+  background: #174e61;
+}
+
+.service-details tbody tr:nth-child(even) {
+  background: var(--mist);
+}
+
+.service-details tbody tr:hover {
+  background: #d9efef;
+}
+
+@media (max-width: 575px) {
+  .service-details {
+    padding: 10px;
+  }
+
+  .service-details th, .service-details td {
+    padding: 8px 4px;
+    font-size: 0.84rem;
+    overflow-wrap: anywhere;
+  }
+}

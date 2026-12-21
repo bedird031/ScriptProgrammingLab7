@@ -1,0 +1,120 @@
+/* Bedirhan Demir · CV */
+:root {
+  --accent-color: #106e78;
+  --heading-color: #152f48;
+  --line: #d3e2e7;
+  --shadow: 0 6px 22px rgb(21 47 72 / 7%);
+}
+
+.contact {
+  background: #f2f8f9;
+  margin-top: 22px;
+  padding: 36px 0;
+}
+
+.section-title {
+  padding-bottom: 26px;
+}
+
+.feedback-form {
+  background: white;
+  padding: clamp(14px, 3vw, 28px);
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+}
+
+.feedback-form button {
+  color: white;
+  background: var(--accent-color);
+  padding: 10px 24px;
+  border: 1px solid var(--accent-color);
+  border-radius: 9px;
+  font-weight: 600;
+}
+
+.feedback-form button[type="reset"] {
+  color: var(--accent-color);
+  background: white;
+}
+
+.feedback-form button:enabled:hover {
+  background: #094854;
+  color: white;
+}
+
+.feedback-form button:disabled {
+  color: #415665;
+  background: #dfe9ed;
+  border-color: #c8d8de;
+  cursor: not-allowed;
+}
+
+/* LW11 · Feedback fields, validation errors and results */
+.feedback-form label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.feedback-form input {
+  border: 1px solid #a1b9c3;
+  border-radius: 8px;
+  padding: 11px;
+}
+
+.feedback-form input:focus {
+  border-color: var(--accent-color);
+  box-shadow: 0 0 0 3px #d4efef;
+}
+
+.feedback-form legend {
+  float: none;
+  color: var(--heading-color);
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.feedback-form fieldset .row {
+  align-items: end;
+}
+
+.feedback-form input[aria-invalid="true"] {
+  border-color: #ac3030;
+  background: #fff8f8;
+}
+
+.field-error {
+  display: block;
+  min-height: 1.4em;
+  color: #a32828;
+  margin-top: 3px;
+  font-size: 0.875rem;
+}
+
+.form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+#form-output:not(:empty) {
+  margin-top: 20px;
+  padding: 20px;
+  background: white;
+  border-left: 4px solid var(--accent-color);
+  border-radius: 8px;
+  overflow-wrap: anywhere;
+}
+
+#form-output p {
+  margin: 3px 0;
+}
+
+#form-output p:last-child {
+  color: var(--accent-color);
+  font-weight: 700;
+  border-top: 1px solid var(--line);
+  padding-top: 10px;
+  margin-top: 10px;
+}
